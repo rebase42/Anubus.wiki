@@ -1,3 +1,5 @@
+Note: We elected to not take Anubus into production and will not invest any more into the project. Feel free to take it forward yourself.
+
 # Anubus
 
 Anubus is Nimbus, but just rolled forward to support the latest Azure Service Bus client.
